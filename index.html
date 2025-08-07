@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <title>Forki</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg position-fixed top-0 start-0 end-0 z-3">
+      <div class="container">
+        <a class="navbar-brand logo fs-4 fw-bold" href="#">Forki</a>
+        <button
+          class="navbar-toggler bg-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link active text-white fw-bold"
+                aria-current="page"
+                href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" aria-current="page" href="#about"
+                >About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" aria-current="page" href="#serv"
+                >Services</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" aria-current="page" href="#prot"
+                >Portfolio</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" aria-current="page" href="#testmonial"
+                >Testimonial</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" aria-current="page" href="#blog"
+                >Blog</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" aria-current="page" href="#contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Header -->
+    <header class="vh-100" id="home">
+      <div class="overlay bg-black opacity-50"></div>
+      <div
+        class="position-relative top-50 start-50 translate-middle text-center"
+      >
+        <h1 class="h3 text-white mb-2 fw-bold">Hello i'm</h1>
+        <h3 class="name mb-2 fw-bold">Einstein</h3>
+        <p
+          class="mb-2 text-white fs-4 d-flex justify-content-center align-items-center gap-2 flex-wrap"
+        >
+          Theoretical Physicist & <span id="myElement"></span>
+        </p>
+      </div>
+    </header>
+    <!-- About -->
+    <section class="mt-5" id="about">
+      <div class="container">
+        <div class="row">
+          <!-- Cols6 -->
+          <div class="col-12 col-lg-6">
+            <div class="image position-relative">
+              <!-- العنصر ده فيه overflow: hidden -->
+              <div class="image-wrapper overflow-hidden position-relative">
+                <img src="./Image/about.jpg" alt="about" />
+                <div
+                  class="soical w-100 h-100 bg-black opacity-50 position-absolute d-flex justify-content-center align-items-center rounded-2"
+                >
+                  <a href="#"
+                    ><i class="fa-brands fa-facebook-f me-2 text-white fs-5"></i
+                  ></a>
+                  <a href="#"
+                    ><i class="fa-brands fa-twitter me-2 text-white fs-5"></i
+                  ></a>
+                  <a href="#"
+                    ><i class="fa-brands fa-google me-2 text-white fs-5"></i
+                  ></a>
+                  <a href="#"
+                    ><i class="fa-brands fa-github me-2 text-white fs-5"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cols6 -->
+          <div class="col-12 col-lg-6">
+            <div>
+              <h2
+                class="position-relative mb-4 pb-2 text-black fw-bold heading-about"
+              >
+                HELLO,
+              </h2>
+              <p class="position-relative mt-3 mb-4 pb-4 pargrafh-about">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor
+                in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                nulla pariatur. Excepteur sint occaecat cupidatat non proident,
+                sunt in culpa qui officia deserunt mollit anim id est laborum.
+              </p>
+              <p><span class="spn-about fw-bold">Name</span>: Rdam smith</p>
+              <p>
+                <span class="spn-about fw-bold">Job Title</span>: UI/UX Designer
+              </p>
+              <p><span class="spn-about fw-bold">Age</span>: 26 Year</p>
+              <p>
+                <span class="spn-about fw-bold">Location</span>: United States,
+                US
+              </p>
+              <p><span class="spn-about fw-bold">Freelance</span>: Available</p>
+              <p>
+                <span class="spn-about fw-bold">E-mail</span>: example@gmail.com
+              </p>
+              <div>
+                <button type="button" class="btn btn-danger">
+                  Download CV <i class="fa-solid fa-download"></i>
+                </button>
+                <button type="button" class="btn btn-danger">
+                  Hire Me <i class="fa-brands fa-telegram"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Services -->
+    <section class="mt-5" id="serv">
+      <div class="container">
+        <h2
+          class="head-serv fs-1 fw-bold text-center text-black position-relative border-2 border-bottom border-danger m-auto pb-3 mb-5"
+        >
+          Our Services
+        </h2>
+        <div class="row">
+          <div class="col-12 col-lg-6 col-xl-3">
+            <div class="pb-5 text-center">
+              <i class="fas fa-calculator text-danger fs-4 mb-2"></i>
+              <h3 class="mb-2 fs-5 fw-bold">UI/UX DESIGN</h3>
+              <p class="mb-2 heading-servs">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Ratione adipisci mollitia quis necstatibus.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-3">
+            <div class="pb-5 text-center">
+              <i class="fa-solid fa-code text-danger fs-4 mb-2"></i>
+              <h3 class="mb-2 fs-5 fw-bold">APP DEVELOPMENT</h3>
+              <p class="mb-2 heading-servs">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Ratione adipisci mollitia quis necstatibus.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-3">
+            <div class="pb-5 text-center">
+              <i class="fas fa-chart-bar text-danger fs-4 mb-2"></i>
+              <h3 class="mb-2 fs-5 fw-bold">PRODUCT DESIGN</h3>
+              <p class="mb-2 heading-servs">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Ratione adipisci mollitia quis necstatibus.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-3">
+            <div class="pb-5 text-center">
+              <i class="fa-solid fa-gear text-danger fs-4 mb-2"></i>
+              <h3 class="mb-2 fs-5 fw-bold">SETTING PAGE</h3>
+              <p class="mb-2 heading-servs">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Ratione adipisci mollitia quis necstatibus.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Portfilio -->
+    <section class="mt-5" id="prot">
+      <div class="container">
+        <h2
+          class="head-serv fs-1 fw-bold text-center text-black position-relative border-2 border-bottom border-danger m-auto pb-3 mb-5"
+        >
+          Our Portfolio
+        </h2>
+        <ul class="nav justify-content-center mb-5">
+          <li class="nav-item">
+            <a class="nav-link active fw-bold" aria-current="page" href="#"
+              >ALL</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#">GRAPHIC</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#">WEB DESIGN</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#">BRANDING</a>
+          </li>
+        </ul>
+        <div class="row g-3">
+          <div class="col-12 col-lg-6 col-xl-4">
+            <div class="position-relative up-prot">
+              <img src="./Image/1.jpg" class="w-100" alt="portfolio" />
+              <div class="parent-icon">
+                <i class="fa-solid fa-image fs-3 position-absolute"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-4">
+            <div class="position-relative up-prot">
+              <img src="./Image/2.jpg" class="w-100" alt="portfilio" />
+              <div class="parent-icon">
+                <i class="fa-solid fa-image fs-3 position-absolute"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-4">
+            <div class="position-relative up-prot">
+              <img src="./Image/3.jpg" class="w-100" alt="portfilio" />
+              <div class="parent-icon">
+                <i class="fa-solid fa-image fs-3 position-absolute"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-4">
+            <div class="position-relative up-prot">
+              <img src="./Image/4.jpg" class="w-100" alt="portfilio" />
+              <div class="parent-icon">
+                <i class="fa-solid fa-image fs-3 position-absolute"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-4">
+            <div class="position-relative up-prot">
+              <img src="./Image/5.jpg" class="w-100" alt="portfilio" />
+              <div class="parent-icon">
+                <i class="fa-solid fa-image fs-3 position-absolute"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-4">
+            <div class="position-relative up-prot">
+              <img src="./Image/6.jpg" class="w-100" alt="portfilio" />
+              <div class="parent-icon">
+                <i class="fa-solid fa-image fs-3 position-absolute"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Testimonial -->
+    <section class="mt-5" id="testmonial">
+      <h2
+        class="head-serv fs-1 fw-bold text-center text-black position-relative border-2 border-bottom border-danger m-auto pb-3 mb-5"
+      >
+        Client's Feedback
+      </h2>
+
+      <div class="container">
+        <div id="carouselExampleIndicators" class="carousel slide">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row">
+                <div class="col-12 col-md-2">
+                  <div class="image-feedback position-relative">
+                    <img
+                      src="./Image/sheva.jpg"
+                      class="feedback-img position-absolute top-50 start-50 translate-middle rounded-circle z-3"
+                      alt="Andriy Shevchenko"
+                    />
+                  </div>
+                </div>
+                <div class="col-12 col-md-10">
+                  <div>
+                    <h3 class="mt-3 mb-2 fs-4 fw-bold">Andriy Shevchenko</h3>
+                    <p class="fs-6 text-body-secondary">
+                      <i class="fa-solid fa-location-dot"></i> Ukraine
+                    </p>
+                    <p class="par-feed my-2">
+                      Former professional footballer and manager. One of the
+                      best strikers of his generation, known for his time at AC
+                      Milan and Dynamo Kyiv. Ballon d'Or winner in 2004.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row">
+                <div class="col-12 col-md-2">
+                  <div class="image-feedback position-relative">
+                    <img
+                      src="./Image/Ederard_.jpg"
+                      class="feedback-img position-absolute top-50 start-50 translate-middle rounded-circle z-3"
+                      alt="Edgar Davids"
+                    />
+                  </div>
+                </div>
+                <div class="col-12 col-md-10">
+                  <div>
+                    <h3 class="mt-3 mb-2 fs-4 fw-bold">Edgar Davids</h3>
+                    <p class="fs-6 text-body-secondary">
+                      <i class="fa-solid fa-location-dot"></i> Netherlands
+                    </p>
+                    <p class="par-feed my-2">
+                      A legendary Dutch midfielder known for his energy,
+                      tenacity, and iconic goggles. Played for clubs like Ajax,
+                      Juventus, and Barcelona. A key figure in the Netherlands
+                      national team during the late 90s and early 2000s.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row">
+                <div class="col-12 col-md-2">
+                  <div class="image-feedback position-relative">
+                    <img
+                      src="./Image/Rummineg.jpg"
+                      class="feedback-img position-absolute top-50 start-50 translate-middle rounded-circle z-3"
+                      alt="Karl-Heinz Rummenigge"
+                    />
+                  </div>
+                </div>
+                <div class="col-12 col-md-10">
+                  <div>
+                    <h3 class="mt-3 mb-2 fs-4 fw-bold">
+                      Karl-Heinz Rummenigge
+                    </h3>
+                    <p class="fs-6 text-body-secondary">
+                      <i class="fa-solid fa-location-dot"></i> Germany
+                    </p>
+                    <p class="par-feed my-2">
+                      German football legend and two-time Ballon d'Or winner.
+                      Known for his time at Bayern Munich and Inter Milan. Later
+                      became chairman of Bayern Munich and played a major role
+                      in its modern success.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Our Blog -->
+    <section class="mt-5" id="blog">
+      <h2
+        class="head-serv fs-1 fw-bold text-center text-black position-relative border-2 border-bottom border-danger m-auto pb-3 mb-5"
+      >
+        Our Blog
+      </h2>
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-lg-6 col-xl-4">
+            <div>
+              <img src="./Image/12.jpg" class="w-100 h-100" alt="blog" />
+              <p class="my-2 text-body-secondary">23 November, 2015</p>
+              <h3 class="mb-3 fs-3 fw-bold">Web Design Blog Post</h3>
+              <p class="mb-2 text-body-secondary">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Consequuntur ea, quis magnam deserunt eius incidunt repellat
+                molestiae.
+              </p>
+              <a href="#" class="text-body-secondary fw-bold"
+                >READ MORE <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-4">
+            <div>
+              <video
+                src="./video/mov_bbb.mp4"
+                class="w-100 h-100"
+                controls
+                autoplay
+              ></video>
+              <p class="my-2 text-body-secondary">20 April, 2018</p>
+              <h3 class="mb-3 fs-3 fw-bold">Development Blog Post</h3>
+              <p class="mb-2 text-body-secondary">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Consequuntur ea, quis magnam deserunt eius incidunt repellat
+                molestiae.
+              </p>
+              <a href="#" class="text-body-secondary fw-bold"
+                >READ MORE <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-12 col-xl-4 mt-lg-4 mt-xl-0">
+            <div>
+              <img src="./Image/32.jpg" class="w-100 h-100" alt="blog" />
+              <p class="my-2 text-body-secondary">17 May, 2017</p>
+              <h3 class="mb-3 fs-3 fw-bold">17 May, 2017</h3>
+              <p class="mb-2 text-body-secondary">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Consequuntur ea, quis magnam deserunt eius incidunt repellat
+                molestiae.
+              </p>
+              <a href="#" class="text-body-secondary fw-bold"
+                >READ MORE <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact -->
+    <section class="mt-5" id="contact">
+      <h2
+        class="head-serv fs-1 fw-bold text-center text-black position-relative border-2 border-bottom border-danger m-auto pb-3 mb-5"
+      >
+        Contact Us
+      </h2>
+      <div class="container">
+        <form>
+          <div class="row">
+            <div class="col-12 col-lg-6 mb-3">
+              <input type="text" class="form-control" placeholder="Name" />
+            </div>
+            <div class="col-12 col-lg-6 mb-3">
+              <input type="email" class="form-control" placeholder="Email" />
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <input
+              type="text"
+              class="form-control"
+              aria-describedby="Subject"
+              placeholder="Subject"
+              name="Subject"
+            />
+          </div>
+          <div class="mb-3">
+            <textarea
+              class="form-control"
+              placeholder="Messge For Me"
+              name="Messge"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-danger">SEND MESSEGE</button>
+        </form>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="py-5 text-center mt-3">
+      <div class="soical-footer d-flex justify-content-center gap-3 mb-3">
+        <a href="#" class="text-white">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#" class="text-white">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+        <a href="#" class="text-white">
+          <i class="fa-brands fa-google"></i>
+        </a>
+        <a href="#" class="text-white">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+      <p class="my-3 text-white fw-bold">
+        Copy Right 2018 © By
+        <span class="text-danger fw-bold">Theme-fair</span> All Rights Reserved
+      </p>
+    </footer>
+  </body>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/typeit/dist/index.umd.js"></script>
+  <script src="./js/index.js"></script>
+</html>

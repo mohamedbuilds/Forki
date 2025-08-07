@@ -1,0 +1,237 @@
+:root {
+  --main-color: #ff305b;
+  --seconed-color: #555555;
+}
+html {
+  scroll-behavior: smooth !important;
+}
+a {
+  text-decoration: none !important;
+}
+header {
+  background-image: url(../Image/albert_einstein-e1371966098730.jpeg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+.name {
+  font-size: 4rem;
+  color: var(--main-color);
+}
+
+.navbar {
+  background-color: #00000096;
+}
+
+.logo,
+.navbar-nav .nav-link.active {
+  color: var(--main-color) !important;
+}
+.nav-link:hover {
+  color: var(--main-color) !important;
+}
+.image {
+  background-color: #eee;
+}
+
+.image::before {
+  content: "";
+  position: absolute;
+  border: 0.4375rem solid var(--seconed-color);
+  width: 90%;
+  height: 90%;
+  top: -1.25rem;
+  left: -1.25rem;
+  border-radius: 0.625rem;
+  -webkit-border-radius: 0.625rem;
+  -moz-border-radius: 0.625rem;
+  -ms-border-radius: 0.625rem;
+  -o-border-radius: 0.625rem;
+  z-index: -1;
+}
+
+/* عنصر مغلف علشان يتحكم في overflow بدون ما يأثر على before */
+.image-wrapper {
+  overflow: hidden;
+}
+
+/* الحالة الأساسية: السوشيال تحت */
+.soical {
+  bottom: -100%;
+  transition: bottom 0.5s ease;
+  -webkit-transition: bottom 0.5s ease;
+  -moz-transition: bottom 0.5s ease;
+  -ms-transition: bottom 0.5s ease;
+  -o-transition: bottom 0.5s ease;
+}
+
+/* عند الهوفر تطلع */
+.image-wrapper:hover .soical {
+  bottom: 0;
+}
+
+.soical a i:hover {
+  color: var(--main-color) !important;
+}
+
+.heading-about::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 0.25rem;
+  background-color: var(--main-color);
+  left: -0.9375rem;
+}
+.pargrafh-about,
+.spn-about,
+.heading-servs {
+  color: var(--seconed-color);
+}
+
+.pargrafh-about::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 0.0625rem;
+  left: 0;
+  bottom: 0;
+  border: 0.0625rem dashed #999999;
+}
+.btn:hover {
+  background-color: #ec2403 !important;
+}
+.head-serv {
+  width: fit-content;
+}
+.head-serv::after {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 0.125rem;
+  background-color: var(--main-color);
+  left: 50%;
+  bottom: 0.625rem;
+  transform: translateX(-50%);
+}
+
+.head-serv::before {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 0.125rem;
+  background-color: var(--main-color);
+  left: 50%;
+  bottom: -0.625rem;
+  transform: translateX(-50%);
+}
+
+.nav-link {
+  color: #333333 !important;
+}
+
+.nav-link.active {
+  color: var(--main-color) !important;
+}
+.parent-icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  transition: 0.3s ease-in-out;
+}
+.up-prot:hover .parent-icon {
+  opacity: 1;
+}
+
+.parent-icon i {
+  color: var(--main-color);
+  bottom: 0.625rem;
+  right: 0.625rem;
+}
+
+.carousel-indicators {
+  bottom: -3.125rem !important;
+}
+
+.carousel-indicators .active {
+  margin: 0 0.1875rem;
+  padding: 0.1875rem 0.625rem !important;
+  background-color: #ff0a3d !important;
+  border-radius: 3.125rem;
+  border: 0.0625rem solid transparent !important;
+  -webkit-border-radius: 3.125rem;
+  -moz-border-radius: 3.125rem;
+  -ms-border-radius: 3.125rem;
+  -o-border-radius: 3.125rem;
+  width: 1.375rem !important;
+}
+.carousel-indicators [data-bs-target]:not(.active) {
+  width: 0.625rem !important;
+  height: 0.625rem !important;
+  border-radius: 50% !important;
+  border: 0.0625rem solid #ff0a3d !important;
+  padding: 0 !important;
+}
+.carousel-indicators [data-bs-target] {
+  transition: all 0.3s ease !important;
+  -webkit-transition: all 0.3s ease !important;
+  -moz-transition: all 0.3s ease !important;
+  -ms-transition: all 0.3s ease !important;
+  -o-transition: all 0.3s ease !important;
+}
+.carousel-item img {
+  width: 6.25rem;
+}
+
+.image-feedback {
+  width: 9.375rem;
+  height: 9.375rem;
+}
+
+.image-feedback::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 9.375rem solid #ff305b;
+  border-right: 9.375rem solid transparent;
+  z-index: 1;
+}
+
+.feedback-img {
+  border: 0.375rem solid #f1f1f1;
+}
+.par-feed {
+  color: #555555;
+  font-style: italic;
+}
+form textarea {
+  height: 9.375rem;
+}
+
+footer {
+  background-color: #333333;
+}
+footer .soical-footer a {
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+}
+.soical-footer a:hover {
+  color: var(--main-color) !important;
+}
